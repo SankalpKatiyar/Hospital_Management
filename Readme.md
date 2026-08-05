@@ -51,3 +51,7 @@ It includes raw ingestion, transformation, validation, security, and analytics s
 | `VW_REVENUE_BY_DEPT`         | Department-wise revenue insights                            |
 | `VW_PATIENT_UTILIZATION`     | Patient engagement and lifetime value tracking              |
 | `VW_REVENUE_BY_PAYMENT_TYPE` | Revenue distribution by payment mode                        |
+
+
+## Datasets Link 
+https://drive.google.com/drive/folders/1bLB4TwTdZf4UVnTX5j5E_CfDOurh4VQu?usp=sharing
